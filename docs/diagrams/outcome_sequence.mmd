@@ -1,0 +1,12 @@
+sequenceDiagram
+  participant R as Assigned Recruiter
+  participant O as Placement Officer
+  participant S as Student
+  participant DB as PostgreSQL
+  R->>DB: proposed selected/rejected outcome
+  Note over S,DB: proposal is not visible as a final result
+  O->>DB: lock application and outcome
+  O->>DB: publish outcome and final application state atomically
+  DB->>DB: append audit event
+  S->>DB: view own application
+  DB-->>S: published final outcome

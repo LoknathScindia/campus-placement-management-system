@@ -1,0 +1,8 @@
+flowchart TB
+  Browser[Student Officer Recruiter Browser] --> Templates[Jinja Templates and Forms]
+  Templates --> Routes[Flask Blueprints]
+  Routes --> Services[Business Services]
+  Services --> Repositories[Repository Queries]
+  Services --> Security[RBAC CSRF Rate Limits Audit]
+  Repositories --> DB[(PostgreSQL)]
+  Services --> DB

@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> Draft
+  Draft --> Published: complete future-dated drive
+  Published --> Closed: officer closes drive
+  [*] --> Submitted
+  Submitted --> UnderReview: assigned recruiter
+  UnderReview --> Selected: officer publishes selected
+  UnderReview --> Rejected: officer publishes rejected

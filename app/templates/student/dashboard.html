@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block title %}Student dashboard | CPMS{% endblock %}{% block content %}
+<section class="hero"><div><p class="eyebrow">STUDENT DASHBOARD</p><h1>Welcome, {{ current_user.full_name }}</h1><p>Manage your verified academic profile and recruitment applications.</p></div><a class="button secondary" href="{{ url_for('student.drives') }}">Browse drives</a></section>
+<section class="metric-grid">
+  <article class="metric"><span>Profile</span><strong class="status {{ 'success' if profile.verified else 'warning' }}">{{ 'Verified' if profile.verified else 'Needs verification' }}</strong></article>
+  <article class="metric"><span>Available drives</span><strong>{{ available_drives }}</strong></article><article class="metric"><span>Eligible drives</span><strong>{{ eligible_drives }}</strong></article><article class="metric"><span>Applications</span><strong>{{ applications }}</strong></article><article class="metric"><span>Under review</span><strong>{{ under_review }}</strong></article><article class="metric"><span>Upcoming interviews</span><strong>{{ upcoming_schedules }}</strong></article><article class="metric"><span>Published results</span><strong>{{ published_results }}</strong></article>
+</section>
+<section><div class="section-heading"><div><p class="eyebrow">RECENT ANNOUNCEMENTS</p><h2>Published recruitment drives</h2></div><a href="{{ url_for('student.drives') }}">See all</a></div>
+{% if recent_drives %}<div class="card-grid">{% for drive in recent_drives %}<article class="card"><p class="eyebrow">{{ drive.company_name }}</p><h3>{{ drive.job_title }}</h3><p>Deadline: {{ drive.deadline|kolkata }}</p><a href="{{ url_for('student.drive_detail', drive_id=drive.drive_id) }}">View eligibility and apply</a></article>{% endfor %}</div>{% else %}<p>No published drives are available.</p>{% endif %}</section>
+{% endblock %}

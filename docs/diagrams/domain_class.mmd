@@ -1,0 +1,17 @@
+classDiagram
+  class User {+user_id +email +role +is_active}
+  class StudentProfile {+student_id +usn +branch +cgpa +backlogs +verified}
+  class Recruiter {+recruiter_id +company}
+  class Drive {+drive_id +company_name +job_title +eligible_branches +deadline +status}
+  class Application {+application_id +status +submitted_at}
+  class Schedule {+schedule_id +date_time +venue}
+  class Outcome {+outcome_id +proposed_result +final_result +published_at}
+  class AuditEvent {+event_id +action +entity_type +timestamp +outcome}
+  User "1" --> "0..1" StudentProfile
+  User "1" --> "0..1" Recruiter
+  Recruiter "1" --> "0..*" Drive
+  StudentProfile "1" --> "0..*" Application
+  Drive "1" --> "0..*" Application
+  Drive "1" --> "0..*" Schedule
+  Application "1" --> "0..1" Outcome
+  User "1" --> "0..*" AuditEvent

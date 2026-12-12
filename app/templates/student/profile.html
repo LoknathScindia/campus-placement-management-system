@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block title %}My profile | CPMS{% endblock %}{% block content %}
+<section class="form-page"><p class="eyebrow">STUDENT PROFILE</p><h1>Academic profile</h1><p>Verification: <strong class="status {{ 'success' if profile.verified else 'warning' }}">{{ 'Verified' if profile.verified else 'Unverified' }}</strong>. Updating branch, CGPA, or active backlogs resets verification.</p>
+<form method="post" class="two-column">{{ form.hidden_tag() }}
+{% for field in [form.full_name, form.email, form.phone, form.usn, form.branch, form.cgpa, form.backlogs] %}<label>{{ field.label }}{{ field() }}</label>{% for error in field.errors %}<small class="error">{{ error }}</small>{% endfor %}{% endfor %}
+<div>{{ form.submit(class_='button primary') }}</div></form></section>{% endblock %}

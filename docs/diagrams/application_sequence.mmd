@@ -1,0 +1,16 @@
+sequenceDiagram
+  participant S as Student
+  participant UI as Flask Route
+  participant E as Eligibility Service
+  participant DB as PostgreSQL
+  S->>UI: POST application
+  UI->>DB: lock current drive
+  UI->>E: evaluate verified profile and drive
+  E->>DB: query duplicate application
+  alt ineligible or duplicate
+    UI-->>S: validation or conflict response
+  else eligible
+    UI->>DB: insert Submitted application
+    DB-->>UI: unique constraint protected commit
+    UI-->>S: confirmation
+  end
