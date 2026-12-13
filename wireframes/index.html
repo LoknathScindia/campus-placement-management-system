@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPMS Interactive Wireframes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="prototype-bar">
+    <div class="prototype-brand"><span class="brand-mark">C</span><div><strong>CPMS</strong><small>DESIGN PHASE · INTERACTIVE WIREFRAMES</small></div></div>
+    <div class="prototype-controls">
+      <label for="page-select">Page</label><select id="page-select" aria-label="Design page"></select>
+      <label for="screen-select">Frame</label><select id="screen-select" aria-label="Wireframe screen"></select>
+      <div class="viewport-switch" role="group" aria-label="Preview size"><button data-size="desktop" class="active">Desktop</button><button data-size="tablet">Tablet</button><button data-size="mobile">Mobile</button></div>
+    </div>
+  </header>
+  <div class="canvas-top"><div><span class="eyebrow">BNMIT · SOFTWARE ENGINEERING · 2026–2027</span><h1 id="canvas-title">Project overview</h1><p id="canvas-subtitle"></p></div><span class="prototype-label">INTERACTIVE PROTOTYPE <span>●</span> FICTIONAL DATA</span></div>
+  <main id="canvas" class="canvas"><div id="frame" class="frame desktop"><div id="app"></div></div></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="overlay" class="overlay" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div id="modal-content"></div></div></div>
+</body>
+</html>
