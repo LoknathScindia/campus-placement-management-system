@@ -20,4 +20,3 @@ Prototype state exists only in the current browser tab and resets on refresh. No
 ## Coverage
 
 Pages 00–09 provide overview, reusable components, public/authentication screens, student, placement officer, recruiter, system and SDG states, mobile access, user-flow diagrams, and FR-01–FR-14 traceability. The frame selector contains all 32 named desktop screens. Screen 08 opens a modal, and relevant actions use accessible text, visible focus styles, notifications, and confirmation dialogs.
-
