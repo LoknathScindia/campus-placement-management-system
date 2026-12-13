@@ -4,7 +4,7 @@ Open [index.html](index.html) in a modern browser. No server, network connection
 
 Use **Page** and **Frame** in the dark top bar to navigate the design, or interact with buttons within a frame. **Desktop**, **Tablet**, and **Mobile** preview the responsive frames. Page 07 opens the seven requested mobile screens directly at 390 px. Desktop frames are 1440 × 1024 px minimum, tablet 768 × 1024 px minimum, and mobile 390 × 844 px minimum; longer content scrolls.
 
-The prototype is an editable HTML/CSS/JavaScript design artifact. Text, layout, states, and reusable controls can be edited in `index.html`, `styles.css`, and `app.js`. The files do not represent native Figma frames, Auto Layout, component variants, or Figma prototype connections. The Figma connection is needed for a native editable Figma file.
+The prototype is an editable HTML/CSS/JavaScript design artifact. Text, layout, states, and reusable controls can be edited in `index.html`, `styles.css`, and `app.js`. A separate [editable Figma design](https://www.figma.com/design/xwd96uF5N2Trl7v7AvkQ5Q) contains the desktop and mobile frames. Its native prototype links and component library remain incomplete; the clickable workflows are in the browser prototype.
 
 ## Try the workflows
 
@@ -20,3 +20,4 @@ Prototype state exists only in the current browser tab and resets on refresh. No
 ## Coverage
 
 Pages 00–09 provide overview, reusable components, public/authentication screens, student, placement officer, recruiter, system and SDG states, mobile access, user-flow diagrams, and FR-01–FR-14 traceability. The frame selector contains all 32 named desktop screens. Screen 08 opens a modal, and relevant actions use accessible text, visible focus styles, notifications, and confirmation dialogs.
+
